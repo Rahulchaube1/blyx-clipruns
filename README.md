@@ -4,14 +4,14 @@
 
 Count overloaded samples and the longest continuous run. This Blyx library is part of the vision, audio and speech collection.
 
-Identical peak readings can represent a single transient or a sustained overload. Inspect run length alongside frame energy. [librosa, frame energy](https://librosa.org/doc/latest/generated/librosa.feature.rms.html)
+Identical peak readings can represent a single transient or a sustained overload. Inspect run length alongside frame energy. [librosa, frame energy](https://librosa.org/doc/0.11.0/generated/librosa.feature.rms.html)
 
 ## Install and run
 
 Install [Blyx 0.2.1](https://www.blyx-lang.space/download) with a Rust toolchain and host linker for native builds.
 
 ```sh
-git clone --depth 1 --branch v0.1.0 https://github.com/Rahulchaube1/blyx-clipruns.git
+git clone --depth 1 --branch v0.1.1 https://github.com/Rahulchaube1/blyx-clipruns.git
 cd blyx-clipruns
 blyxc native-run example.blyx
 blyxc native-run tests.blyx
@@ -24,7 +24,7 @@ blyxc native-run tests.blyx
 Run this in the directory containing your application's entry file.
 
 ```sh
-git clone --depth 1 --branch v0.1.0 https://github.com/Rahulchaube1/blyx-clipruns.git vendor/clipruns
+git clone --depth 1 --branch v0.1.1 https://github.com/Rahulchaube1/blyx-clipruns.git vendor/clipruns
 ```
 
 ```blyx
