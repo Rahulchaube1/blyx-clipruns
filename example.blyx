@@ -1,0 +1,13 @@
+use clipruns;
+
+fn main() {
+    let samples = [1, -1, 0, 1];
+    let ceiling = 1.0;
+    let result = clipruns_count(samples, ceiling);
+    if len(result) == 0 { println!("invalid"); return; }
+    let mut i = 0;
+    while i < len(result) {
+        println!(at(result, i));
+        i += 1;
+    }
+}
